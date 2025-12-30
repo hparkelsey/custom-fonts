@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'At Aero Semibold';
+  src: url('https://cdn.jsdelivr.net/gh/hparkelsey/custom-fonts/AtAero-Semibold.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/hparkelsey/custom-fonts/AtAero-Semibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+}
